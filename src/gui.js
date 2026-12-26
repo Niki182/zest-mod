@@ -92,7 +92,7 @@ modules.gui = '2026-December-16';
 // Declarations
 
 var SnapVersion = '12.4.6';
-var ForkVersion = '0.1';
+var ForkVersion = '0.1.2';
 
 var IDE_Morph;
 var ProjectDialogMorph;
