@@ -4506,7 +4506,7 @@ IDE_Morph.prototype.snapMenu = function () {
     menu.addItem(
         'Download source',
         () => window.open(
-                'https://github.com/jmoenig/Snap/releases/latest',
+                'https://github.com/niki182/zest-mod/releases/latest',
                 'SnapSource'
             )
     );
